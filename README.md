@@ -41,7 +41,7 @@ This is **a new competitive genre.**
 
 ---
 
-## Initia Hackathon Submission
+## Frontier Hackathon Submission
 
 - **Project Name**: Arcade Chess Arena
 
